@@ -1,0 +1,14 @@
+data:
+  raw_path: "data/raw/air_quality_raw.csv"
+  processed_path: "data/processed/air_quality_clean.parquet"
+model:
+  path: "models/air_quality_rf_model"
+  num_trees: 100
+  max_depth: 10
+api:
+  url: "https://api.openaq.org/v3/locations"
+  country: "VN"
+  date_from: "2021-01-01T00:00:00Z"
+  date_to: "2026-01-01T00:00:00Z"
+  limit: 10000
+  api_key: "" # Add OpenAQ v3 API key here if you have one
